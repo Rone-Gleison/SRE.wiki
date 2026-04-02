@@ -2,7 +2,7 @@
 
 Aumento e redução de recursos, analise e rotacionamento de log.
 
-DISCO 
+[DISCO](url) 
 PACOTES
 CONTAS
 ARQUIVOS E DIRETORIOS
