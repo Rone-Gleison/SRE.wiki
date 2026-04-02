@@ -38,6 +38,8 @@ global:
 
 tar xfz prometheus-2.52.0.linux-amd64.tar.gz
 ```
+</details>
+
 ## INCLUIR NOVO HOST
 
-</details>
+
