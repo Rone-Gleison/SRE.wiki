@@ -1,7 +1,8 @@
 ## TOPOLOGIA
 
 
-## IMPLANTAR
+## CONFIGURAÇÃO
+
 1 - Edite o arquivo sshd_config utilizando o editor de texto vim:
 
 Acesse o arquivo:# vim /etc/ssh/sshd_config
@@ -9,7 +10,7 @@ Acesse o arquivo:# vim /etc/ssh/sshd_config
 Altere o conteúdo utilizando o modelo de configuração do arquivo sshd_config com Hardening aplicado:
 
 ```python
-#CONFIGURAÇÂO SFTP
+#configuração SFTP
 
 HostKey /etc/ssh/ssh_host_rsa_key
 HostKey /etc/ssh/ssh_host_ecdsa_key
@@ -117,13 +118,12 @@ chmod 750 /srv/user_test/
 ```python
 systectl restart sshd
 ```
-## GERENCIAR
-### CRIAR | DELETAR USUÁRIO
-### RESET SENHA
 
-## TSHOOT
-### ERRO DE CONEXÃO
-Antes de tudo, confirmar se trata-se de nosso ambiente ou/e se os dados informados são procedentes.
+## GERENCIAMENTO
+
+
+
+## POSSIVEIS ERROS DE CONEXÃO
 
 Analise dos logs (usuário errado, senha errada):
 Ubuntu/Debia: `/var/log/auth.log`
