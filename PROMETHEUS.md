@@ -2,7 +2,7 @@
 
 <img width="738" height="488" alt="image" src="https://github.com/user-attachments/assets/f2c8d5b6-ed4f-4656-b9c5-5533473e0721" />
 
-## INSTAÇÂO E CONFIGURAÇÃO
+## INSTALAÇÃO E CONFIGURAÇÃO
 ### Pré-requisito
 - Adicionar um disco somente para dados e databse do prometheus, abaixo seguem especificações:
 	- Armazenamento = 500GB (aproximadamente, podendo variar de acordo com a necessidade);
