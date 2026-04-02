@@ -1,4 +1,4 @@
-## Seja bem vindo
+## Seja bem vindo!!
 
 <img width="1000" height="209" alt="image" src="https://github.com/user-attachments/assets/2d47fe3e-312b-4a8c-9e93-2525ee95d820" />
 
