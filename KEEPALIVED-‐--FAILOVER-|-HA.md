@@ -22,7 +22,6 @@ Altere o conteúdo do arquivo ***keepalived.conf*** nas VMs do cluster:
 vim /etc/keepalived/keepalived.conf
 ```
 Modelo utilizando o serviço *apache*. No exemplo abaixo, ocorrerá o failover na indisponibilidade da rede ou serviço.
-## config {.tabset}
   
 ### SERVIDOR MASTER
 
