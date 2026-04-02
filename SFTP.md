@@ -9,7 +9,7 @@ Acesse o arquivo:# vim /etc/ssh/sshd_config
 Altere o conteúdo utilizando o modelo de configuração do arquivo sshd_config com Hardening aplicado:
 
 ```python
-#   $OpenBSD: sshd_config,v 1.103 2018/04/09 20:41:22 tj Exp $
+#CONFIGURAÇÂO SFTP
 
 HostKey /etc/ssh/ssh_host_rsa_key
 HostKey /etc/ssh/ssh_host_ecdsa_key
@@ -78,7 +78,7 @@ groupadd sftp_users
 Por padrão o usuario é criado em /home mas como se trata de sftp iremos alterar para /srv seguindo as boas praticas:
 Crie o usuário# 
 ```python
-useradd -m -c "NOC:usuario de teste sftp" -d /srv/user_test user_test
+useradd -m -c "USER:usuario de teste sftp" -d /srv/user_test user_test
 ```
 Altere a senha# passwd user_test
 
