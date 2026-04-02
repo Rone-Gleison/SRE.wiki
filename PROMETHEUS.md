@@ -1,4 +1,4 @@
-## TOPOLOGIA
+## EXEMPLO DE TOPOLOGIA
 
 <img width="738" height="488" alt="image" src="https://github.com/user-attachments/assets/f2c8d5b6-ed4f-4656-b9c5-5533473e0721" />
 
