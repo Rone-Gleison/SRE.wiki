@@ -1,4 +1,7 @@
 ## TOPOLOGIA
+
+<img width="738" height="488" alt="image" src="https://github.com/user-attachments/assets/f2c8d5b6-ed4f-4656-b9c5-5533473e0721" />
+
 ## INSTAÇÂO E CONFIGURAÇÃO
 ### Pré-requisito
 - Adicionar um disco somente para dados e databse do prometheus, abaixo seguem especificações:
@@ -99,7 +102,7 @@ scrape_configs:
   - job_name: "redis"
     static_configs:
       - targets: ["192.168.1.131:9121"]
-
+```
 </details>
 
 
@@ -168,7 +171,6 @@ Restart=always
 [Install]
 WantedBy=multi-user.target  
 ```
-</details>
 
 8. Reload no daemon:
   
