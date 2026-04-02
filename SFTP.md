@@ -25,7 +25,7 @@ Banner /etc/issue.net
 ClientAliveInterval 300
 ClientAliveCountMax 0
 LoginGraceTime 120
-LogLevel DEBUG
+LogLevel INFO
 MaxStartups 5
 MaxAuthTries 3
 MaxSessions 15
@@ -59,7 +59,7 @@ Ciphers aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@opens
 #Disable the reported weak encryption algorithm(s)
 KexAlgorithms curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256
 
-Subsystem sftp internal-sftp
+Subsystem sftp internal-sftp -l INFO
 
 Match group sftp_users
   ChrootDirectory /srv/%u
