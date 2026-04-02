@@ -14,9 +14,10 @@
 wget https://github.com/prometheus/prometheus/releases/download/v2.52.0/prometheus-2.52.0.linux-amd64.tar.gz
 ```
 2. Descompactar arquivo baixado:
+
 ```
 tar xfz prometheus-2.52.0.linux-amd64.tar.gz
-
+```
 ## INCLUIR NOVO HOST
 
 
