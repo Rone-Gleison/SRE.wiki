@@ -188,9 +188,9 @@ systemctl status prometheus
 ## INCLUIR NOVO HOST
 
 
-Instalae o agent do coletor:
+Instale o agent do coletor:
 
-Via rundeck/ansible execute a playbook de instalação do servidor destino:
+Instale o agente manualmente ou via rundeck/ansible execute a playbook de instalação do servidor destino:
 
 Acessar o arquivo prometheus.yml e adicione ao target referente ao coletor:
 ```
