@@ -134,7 +134,7 @@ egrep  "senha|usuario|ip" /var/log/log_correpondente
 Teste de conexão:
 LINUX: 
 ```python
-nc ip_sftp -v 22
+nc ip_sftp 22 -v
 ```
 WINDOWS: 
 ```
