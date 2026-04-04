@@ -170,9 +170,7 @@ Confiuração:
     #ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-  SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384;
 ```
 
-MTZ-ROBO-W2K-1010.50.6.20psfapp.com.br\- Certificado Digital Paschoalotto (.crt)...\- Certificado Digital psfapp (.crt)...MTZ-NGXEXT...API-BV.PASCHOALOTTO.COM.BRText is not SVG - cannot display
-
-## SSL ICP-BRASILv10 SOLUTI (mTLS)
+## SSL ICP-BRASIL v10 SOLUTI (mTLS)
 
 Para emissão do certificado SSL pela Soluti é necessário criar CSR e assinar o termo digital. O conteúdo do CSR e o valor em Base64 serão utilizados em seus respectivos campos no momento de gerar o certificado.
 
