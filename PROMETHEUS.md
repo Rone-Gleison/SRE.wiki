@@ -3,7 +3,10 @@
 <img width="738" height="488" alt="image" src="https://github.com/user-attachments/assets/f2c8d5b6-ed4f-4656-b9c5-5533473e0721" />
 
 ## INSTALAÇÃO E CONFIGURAÇÃO
-### Pré-requisito
+### Pré-requisito 
+Configuração abaixo suporta o monitoramento de 200 servidores com histórico de +15 dias
+
+- Ambiente criado em VM: 8vCPUS e 16G de RAM
 - Adicionar um disco somente para dados e databse do prometheus, abaixo seguem especificações:
 	- Armazenamento = 500GB (aproximadamente, podendo variar de acordo com a necessidade);
 	- Criptografar com luks;
