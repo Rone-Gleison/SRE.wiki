@@ -70,6 +70,7 @@ service auditd restart ou systemctl  restart auditd
 
 Ajustar o/etc/sudoers para conter hardening e utilização de alias
 
+```
 #
 Defaults    !visiblepw
 Defaults    noexec
@@ -115,3 +116,7 @@ npadmin ALL=(ALL) EXEC:NOPASSWD:USER
 
 #Execução de um comando
 user_teste ALL=(ALL) EXEC:NOPASSWD:/bin/ls
+
+#INCLUIDE DIR
+#@includedir /etc/sudoers.d
+```
