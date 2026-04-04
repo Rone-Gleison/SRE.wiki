@@ -76,7 +76,7 @@ scrape_configs:
     static_configs:
       - targets: ['192.168.1.131:9100']
 
-##MONITORAR PROCESS - OPETELEMETRY -----------------------------
+##MONITORAR PROCESS - OPENTELEMETRY -----------------------------
   - job_name: 'Processes'
     scrape_interval: 10s
     static_configs:      
